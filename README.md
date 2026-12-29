@@ -57,4 +57,4 @@ cp -r opencli-skill ~/.config/opencode/skills/
 
 ## License
 
-MIT
+PolyForm Noncommercial License 1.0.0 (non-commercial use only; commercial use requires a separate written license from the author)
